@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Character Counter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Message Box</h2>
+    <p class="max-info">200 characters max</p>
+
+    <textarea id="messageBox" maxlength="200" rows="6" placeholder="Type your message here..."></textarea>
+
+    <div class="counter-row">
+      <span id="counter">0/200 characters</span>
+    </div>
+
+    <p class="warning" id="warningMsg"></p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
